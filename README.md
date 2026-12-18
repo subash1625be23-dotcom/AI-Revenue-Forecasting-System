@@ -146,8 +146,4 @@ Then open http://127.0.0.1:8000/docs.
 
 This project demonstrates an end-to-end machine learning workflow, from data ingestion and model training to API deployment, testing, and performance monitoring.
 
-## Author
 
-**Swati Chaudhary**
-
-GitHub: https://github.com/swati1623be23
